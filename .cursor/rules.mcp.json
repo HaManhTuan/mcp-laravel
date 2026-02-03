@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "laravel-api": {
+      "command": "node",
+      "args": ["/var/www/ai-tools/mcp-laravel-api-kaitori/dist/server.js"],
+      "env": {
+        "APP_NAME": "kaipa",
+        "DB_HOST": "db",
+        "DB_PORT": "3306",
+        "APP_PORT": "8181"
+      }
+    }
+  }
+}
